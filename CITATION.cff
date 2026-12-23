@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Plug-in battery specs (Germany and the Netherlands)"
+version: "2026-12-23"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://balkonspeicher-rechner.de/speicher-vergleich/"
+authors:
+  - name: "Redaktion Balkonspeicher-Rechner"
+    website: "https://balkonspeicher-rechner.de/"
+  - name: "Redactie Thuisbatterij-Rekenen"
+    website: "https://thuisbatterij-rekenen.nl/"
